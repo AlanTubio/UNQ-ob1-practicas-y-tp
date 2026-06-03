@@ -1,0 +1,23 @@
+1 odd  true .
+2 odd  false .
+2 even  true .
+1 even  false .
+'hola' size 4 .
+3 between: 1 and: 4 true .
+(1 to: 4) size  4 .
+{1. 2. 3} includes: 2 true .
+{} isEmpty  true .
+{1} first
+{} notEmpty  false .
+'' isEmpty  true .
+{1. 2. 3} sum 6 .
+
+unNumero := 1
+
+otroNum := 1
+
+unNumero  + otroNum. 2 .
+
+resultado := otroNum  + unNumero 
+
+resultado
